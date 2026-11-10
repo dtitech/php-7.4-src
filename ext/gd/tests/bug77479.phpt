@@ -18,7 +18,7 @@ imagewbmp($im, __DIR__ . '/77479.wbmp');
 Warning: imagewbmp():%S product of memory allocation multiplication would exceed INT_MAX, failing operation gracefully
  in %s on line %d
 
-Warning: imagewbmp(): Could not create WBMP in %s on line %d
+Warning: imagewbmp(): Could not create WBMP%win %s on line %d
 ===DONE===
 --CLEAN--
 <?php
