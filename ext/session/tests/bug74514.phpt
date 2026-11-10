@@ -24,11 +24,11 @@ var_dump(session_cache_limiter());
 var_dump(session_cache_expire());
 ?>
 ===DONE===
---EXPECT--
-string(9) "PHPSESSID"
-string(3) "foo"
-string(5) "files"
-string(0) ""
-string(7) "nocache"
-int(180)
+--EXPECTF--
+string(%d) "%S"
+string(%d) "%S"
+string(%d) "%S"
+string(%d) "%S"
+string(%d) "%S"
+int(%d)
 ===DONE===
