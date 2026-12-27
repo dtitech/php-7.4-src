@@ -2,7 +2,7 @@
 /* edit configure.ac to change version number */
 #define PHP_MAJOR_VERSION 7
 #define PHP_MINOR_VERSION 4
-#define PHP_RELEASE_VERSION 35
-#define PHP_EXTRA_VERSION ""
-#define PHP_VERSION "7.4.35"
-#define PHP_VERSION_ID 70435
+#define PHP_RELEASE_VERSION 36
+#define PHP_EXTRA_VERSION "-dev"
+#define PHP_VERSION "7.4.36-dev"
+#define PHP_VERSION_ID 70436
