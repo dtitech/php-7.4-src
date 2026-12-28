@@ -16,8 +16,8 @@ var_dump(imap_errors() !== false);
 <?php
 require_once __DIR__ . '/clean.inc';
 ?>
---EXPECT--
+--EXPECTF--
 Create a temporary mailbox and add 2 msgs
-.. mailbox '{127.0.0.1:143/norsh}INBOX.phpttest' created
+.. mailbox '{127.0.0.1%A/norsh}INBOX.phpttest' created
 bool(false)
 bool(true)
